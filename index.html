@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños, Gema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@200;300;400;600;700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/flowers.png" type="image/x-icon">
+</head>
+<body>
+
+  <audio id="bg-music" src="music/musicaFondo.mp3" loop></audio>
+
+  <!-- ═══════════ COVER ═══════════ -->
+  <section id="cover" class="section active">
+    <div id="particles"></div>
+    <div class="gradient-overlay"></div>
+    <div class="cover-content">
+      <div class="badge">🎂</div>
+      <p class="cover-sub">— Para alguien especial —</p>
+      <h1 class="cover-title">
+        <span class="cover-title-line">Feliz Cumpleaños</span>
+          <span class="cover-title-name">Gema</span>
+      </h1>
+      <div class="cover-divider"></div>
+      <p class="cover-hint">Toca el botón para empezar ✨</p>
+      <button class="btn-cover" onclick="showLetter()">
+          <span>Abrir la carta</span>
+        <span class="btn-icon">💌</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════ LETTER ═══════════ -->
+  <section id="letter-section" class="section">
+    <div class="section-bg"></div>
+
+      <div class="letter-prompt">Toca el sobre para abrirlo 💌</div>
+
+    <div class="envelope-wrapper">
+      <div class="envelope" id="envelope" onclick="openEnvelope()">
+        <div class="env-back"></div>
+        <div class="env-body">
+          <div class="env-body-inner"></div>
+        </div>
+        <div class="env-flap">
+          <div class="env-flap-inner"></div>
+        </div>
+        <div class="env-seal">
+          <div class="seal-inner">✨</div>
+        </div>
+        <div class="env-letter">
+          <div class="letter-paper">
+            <div class="letter-scroll">
+            <p class="letter-salutation">Querida Gema,</p>
+            <p>Hoy el mundo se siente más bonito porque hace algunos años llegaste a él. Aunque no nos conozcamos, hay algo seguro: mereces un día tan especial como tú.</p>
+            <p>La vida es un regalo lleno de momentos que esperan ser vividos. Cada amanecer trae una nueva oportunidad para ser feliz, para descubrir algo nuevo, para compartir una sonrisa sincera. Este nuevo año que comienza es como una página en blanco, y tú tienes el poder de escribir en ella la historia más hermosa.</p>
+            <p>Que encuentres alegría en las pequeñas cosas: el calor del sol en tu rostro, una canción que te haga bailar sin razón, una conversación que te robe una sonrisa inesperada. Que tengas el valor de perseguir tus sueños más profundos y la calma para disfrutar cada paso del camino.</p>
+              <p>No importa dónde estés, recuerda que hoy es tu día y mereces toda la felicidad que el mundo puede ofrecer.</p>
+              <p class="letter-closing">Que este nuevo año supere todas tus expectativas y te traiga todo lo que deseas.</p>
+              <p class="letter-signature">Con mucho cariño</p>
+              <p class="letter-emoji">💛</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="letter-footer">
+      <div class="letter-scroll-hint">⬇️ Baja y desliza dentro de la carta para leer completo</div>
+      <button class="btn-flowers" onclick="showFlowers()">
+        <span>Descubrir sorpresa</span>
+        <span class="btn-icon">🌻</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════ FLOWERS ═══════════ -->
+  <section id="flowers-section" class="section">
+    <div class="night"></div>
+
+    <div class="flowers-header">
+      <div class="flowers-badge">🌻</div>
+      <h2 class="flowers-sub">Feliz Cumpleaños</h2>
+      <h1 class="flowers-name">Gema</h1>
+    </div>
+
+    <div class="flowers-decor">
+      <div class="floating-petal" style="--i:1"></div>
+      <div class="floating-petal" style="--i:2"></div>
+      <div class="floating-petal" style="--i:3"></div>
+      <div class="floating-petal" style="--i:4"></div>
+      <div class="floating-petal" style="--i:5"></div>
+      <div class="floating-petal" style="--i:6"></div>
+    </div>
+
+    <div class="flowers-container paused">
+      <div class="flower flower--1">
+        <div class="flower__leafs flower__leafs--1">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+          <div class="flower__line__leaf flower__line__leaf--5"></div>
+          <div class="flower__line__leaf flower__line__leaf--6"></div>
+        </div>
+      </div>
+      <div class="flower flower--2">
+        <div class="flower__leafs flower__leafs--2">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+      <div class="flower flower--3">
+        <div class="flower__leafs flower__leafs--3">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+      <div class="grow-ans" style="--d: 1.2s"><div class="flower__g-long"><div class="flower__g-long__top"></div><div class="flower__g-long__bottom"></div></div></div>
+      <div class="growing-grass"><div class="flower__grass flower__grass--1">
+        <div class="flower__grass--top"></div><div class="flower__grass--bottom"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+        <div class="flower__grass__overlay"></div>
+      </div></div>
+      <div class="growing-grass"><div class="flower__grass flower__grass--2">
+        <div class="flower__grass--top"></div><div class="flower__grass--bottom"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+        <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+        <div class="flower__grass__overlay"></div>
+      </div></div>
+      <div class="grow-ans" style="--d: 2.4s"><div class="flower__g-right flower__g-right--1"><div class="leaf"></div></div></div>
+      <div class="grow-ans" style="--d: 2.8s"><div class="flower__g-right flower__g-right--2"><div class="leaf"></div></div></div>
+      <div class="grow-ans" style="--d: 2.8s"><div class="flower__g-front">
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8"><div class="flower__g-front__leaf"></div></div>
+        <div class="flower__g-front__line"></div>
+      </div></div>
+      <div class="grow-ans" style="--d: 3.2s"><div class="flower__g-fr">
+        <div class="leaf"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+        <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+      </div></div>
+      <div class="long-g long-g--0">
+        <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 2.2s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 3.4s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--1">
+        <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 3.8s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--2">
+        <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--3">
+        <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--4">
+        <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--5">
+        <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--6">
+        <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 4.8s"><div class="leaf leaf--3"></div></div>
+      </div>
+      <div class="long-g long-g--7">
+        <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
+        <div class="grow-ans" style="--d: 3.2s"><div class="leaf leaf--1"></div></div>
+        <div class="grow-ans" style="--d: 3.5s"><div class="leaf leaf--2"></div></div>
+        <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+      </div>
+    </div>
+
+<div class="flowers-bottom">
+      <button class="btn-more" onclick="showSurprises()">
+        <span>Descubrir más sorpresas</span>
+        <!-- Mensaje sugerido para móviles -->
+        <span class="btn-icon">🎁</span>
+      </button>
+
+      <div class="flowers-message">✨ Estas flores son para ti ✨
+
+Desplázate un poquito y toca “Descubrir más sorpresas” cuando estés lista 💛</div>
+
+      <p class="flowers-footer">Con mucho cariño 💐</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ SURPRISES ═══════════ -->
+  <section id="surprises-section" class="section">
+    <div id="confetti-canvas"></div>
+    <div class="section-bg alt"></div>
+
+    <div class="surprises-content">
+      <h2 class="surprises-title">🎁 Sorpresas para ti</h2>
+      <p class="surprises-sub">Toca cada regalo para descubrir tu mensaje especial 🎁</p>
+
+      <div class="gifts-grid" id="giftsGrid">
+        <div class="gift" onclick="openGift(0)">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>Que cada amanecer te recuerde lo valiosa que eres y todo lo que puedes lograr. 🌅</p>
+          </div>
+        </div>
+
+        <div class="gift" onclick="openGift(1)">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>El mundo es un lugar más bonito porque tú estás en él. Nunca lo olvides. 🌍</p>
+          </div>
+        </div>
+
+        <div class="gift" onclick="openGift(2)">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>Que la vida te sorprenda siempre con momentos mágicos que roben tu sonrisa. ✨</p>
+          </div>
+        </div>
+
+        <div class="gift" onclick="openGift(3)">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>Tu sonrisa tiene el poder de iluminar días enteros. Que nunca te falten motivos para sonreír. 😊</p>
+          </div>
+        </div>
+
+        <div class="gift" onclick="openGift(4)">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>Cree en ti tanto como otras personas creen en ti. 💪</p>
+          </div>
+        </div>
+
+        <div class="gift" onclick="openGift(5)">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>Lo mejor está por venir ✨ Este nuevo año de vida será increíble, lleno de bendiciones y alegrías para ti. 🌟</p>
+          </div>
+        </div>
+
+        <div class="gift gift-cake" onclick="openCakeGift()">
+          <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-ribbon-h"></div>
+              <div class="gift-star">⭐</div>
+            </div>
+          </div>
+          <div class="gift-overlay">
+            <p>✨ La sorpresa final te espera... ✨</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FINAL SURPRISE ═══════════ -->
+  <section id="final-section" class="section">
+    <div class="section-bg alt"></div>
+    <div class="final-content">
+      <div class="final-badge">🎂</div>
+      <h2 class="final-title">¡La sorpresa final!</h2>
+
+      <div class="final-cake-container">
+        <div class="cake-plate"></div>
+        <div class="cake-base">
+          <div class="cake-layer cake-layer--1">
+            <div class="cake-frosting"></div>
+            <div class="cake-filling"></div>
+          </div>
+          <div class="cake-layer cake-layer--2">
+            <div class="cake-frosting"></div>
+            <div class="cake-filling"></div>
+          </div>
+          <div class="cake-layer cake-layer--3">
+            <div class="cake-frosting"></div>
+          </div>
+        </div>
+        <div class="cake-candles">
+          <div class="candle" style="--i: 1"><div class="flame"></div></div>
+          <div class="candle" style="--i: 2"><div class="flame"></div></div>
+          <div class="candle" style="--i: 3"><div class="flame"></div></div>
+        </div>
+
+        <div class="cake-message">Feliz Cumpleaños<br>Gema</div>
+      </div>
+
+      <div class="final-message">
+        <p class="final-text">Aunque no te conozca y no sepa nada de ti, hay algo que brilla con claridad: hoy es un día especial porque tú existes. No hace falta saber más para desearte con todo el corazón que la vida te regale momentos inolvidables.</p>
+<p class="final-text">Me pareces una persona increíble, de esas que iluminan sin darse cuenta. Que nunca te falte la alegría, que tus sueños se cumplan y que cada paso que des te acerque a la felicidad que mereces. ✨</p>
+        <p class="final-text">Este pequeño detalle es solo un reflejo de lo especial que es tu día. Que la magia te acompañe siempre.</p>
+<p class="final-text-final">Feliz Cumpleaños, Gema. 💛</p>
+      </div>
+
+      <div class="final-actions">
+        <button class="btn-final" onclick="backToCover()">
+          <span>Volver al inicio</span>
+          <span class="btn-icon">🏠</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="fireworks-container"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
