@@ -139,6 +139,7 @@ function showSurprises() {
     setTimeout(() => {
       surprisesSection.classList.add('active');
       startConfetti();
+      showSwipeHint();
     }, 400);
   }
 
@@ -297,6 +298,35 @@ function launchFireworks() {
     container.appendChild(p);
     setTimeout(() => p.remove(), 1500);
   }
+}
+
+// ─── Swipe hint for gifts ───
+function showSwipeHint() {
+  const hint = document.getElementById('swipeHint');
+  if (!hint) return;
+  hint.style.display = 'flex';
+
+  const surprises = document.getElementById('surprises-section');
+  if (!surprises) return;
+
+  const hideHint = () => {
+    hint.style.opacity = '0';
+    hint.style.transform = 'translateY(20px)';
+    setTimeout(() => {
+      hint.style.display = 'none';
+    }, 500);
+    surprises.removeEventListener('scroll', hideHint);
+    surprises.removeEventListener('touchmove', hideHint);
+  };
+
+  surprises.addEventListener('scroll', hideHint, { once: true });
+  surprises.addEventListener('touchmove', hideHint, { once: true });
+
+  setTimeout(() => {
+    if (hint.style.display !== 'none') {
+      hideHint();
+    }
+  }, 6000);
 }
 
 // ─── Init ───

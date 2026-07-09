@@ -2,7 +2,10 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0a0015">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Feliz Cumpleaños, Gema</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -293,6 +296,10 @@ Desplázate un poquito y toca “Descubrir más sorpresas” cuando estés lista
       <p class="surprises-sub">Toca cada regalo para descubrir tu mensaje especial 🎁</p>
 
       <div class="gifts-grid" id="giftsGrid">
+        <div class="swipe-hint" id="swipeHint">
+          <span class="swipe-icon">👆</span>
+          <span class="swipe-text">Desliza hacia arriba para descubrir la sorpresa especial</span>
+        </div>
         <div class="gift" onclick="openGift(0)">
           <div class="gift-box">
             <div class="gift-lid"></div>
@@ -379,6 +386,7 @@ Desplázate un poquito y toca “Descubrir más sorpresas” cuando estés lista
               <div class="gift-ribbon-h"></div>
               <div class="gift-star">⭐</div>
             </div>
+            <div class="gift-glow"></div>
           </div>
           <div class="gift-overlay">
             <p>✨ La sorpresa final te espera... ✨</p>
